@@ -7,6 +7,14 @@ I use SQL and Python to study customer behaviour and build APIs that make the re
 
 ## Selected work
 
+| Project | What to look for |
+| --- | --- |
+| [Financial analytics dashboard](https://github.com/jedidiakatalaye-lgtm/financial-analytics-dashboard) | Why did profit fall as revenue climbed? A Python dashboard, Power Query and DAX measures explain the gap in a simulated retail year. |
+| [E-commerce backend API](https://github.com/jedidiakatalaye-lgtm/ecommerce-backend-api) | Two buyers compete for the last units. FastAPI and PostgreSQL enforce stock limits and handle repeat requests. Includes a Docker setup and concurrency tests. |
+| [Automated sales pipeline](https://github.com/jedidiakatalaye-lgtm/automated-sales-pipeline) | One duplicate turns growth into an apparent decline. Python validates orders and SQL calculates daily trends. GitHub Actions generates weekly CSV reports from a sample dataset. |
+
+## Customer analytics and SQL
+
 ### [Retail customer segmentation](https://github.com/jedidiakatalaye-lgtm/Retail-Sale-Dashboard) · Data analysis
 
 In a UK retailer's transaction history, 26% of customers accounted for 67% of revenue. I identified 273 formerly frequent buyers who had gone quiet. I'd test a win-back campaign against a holdout group and compare incremental revenue per customer.
